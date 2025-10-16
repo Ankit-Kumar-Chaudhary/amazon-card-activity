@@ -1,0 +1,15 @@
+.ProductTab {
+  max-width: 920px;
+  display: flex;
+  background-color: aqua;
+  padding: 2rem;
+  color: black;
+  border-radius: 0.3rem;
+}
+
+@media (max-width: 768px) {
+  .ProductTab {
+    flex-wrap: wrap;
+    max-width: 220px;
+  }
+}

@@ -1,0 +1,13 @@
+.Price {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  background-color: bisque;
+  border-radius: 0rem 0rem 1rem 1rem;
+}
+.newPrice {
+  font-weight: bold;
+}
+.oldPrice {
+  text-decoration: line-through;
+}
